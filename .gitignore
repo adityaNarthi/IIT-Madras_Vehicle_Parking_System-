@@ -1,0 +1,43 @@
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Environment & build files
+.env
+.vscode/
+.vscode/*
+celerybeat-schedule
+*.log
+*.sqlite3
+*.db
+
+# Exported user data
+exports/
+*.csv
+
+# Frontend build artifacts
+dist/
+build/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Misc
+.vps/
+vps/
